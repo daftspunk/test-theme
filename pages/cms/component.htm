@@ -6,24 +6,23 @@ layout = "default"
 [kitchenSink kSink]
 defaultView = "0"
 
+[kitchenSink kitchenComponent]
+
 [resources]
 less[] = "pages/component.less"
-==
-<?
-function onStart()
-{
-    //dd($this->kitchenSink->property('defaultView'));
-}
-?>
 ==
 <div class="container">
     <h1>Testing Components</h1>
 
-    {{ kitchenSink.property('defaultView') ? 'True' : 'False' }}
+    {{ kSink.property('defaultView') ? 'True' : 'False' }}
 
+    {# Testing an alias with no partials/ksink override, so the component name override in partials/kitchenSink renders instead #}
     {% component 'kSink' %}
 
-    <p><code>getFoo</code> {{ kitchenSink.foo }}</p>
+    {# Testing an alias with its own override, so partials/kitchencomponent renders #}
+    {% component 'kitchenComponent' %}
 
-    <p><code>getTestUser</code> {{ kitchenSink.testUser.userAndCode }}</p>
+    <p><code>getFoo</code> {{ kSink.foo }}</p>
+
+    <p><code>getTestUser</code> {{ kSink.testUser.userAndCode }}</p>
 </div>

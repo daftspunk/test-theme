@@ -14,7 +14,7 @@ fields:
             featurette:
                 name: Featurette
                 description: Large list of features with a screenshot
-                icon: octo-icon-diamond
+                icon: ph ph-diamond
                 fields:
                     _mixin:
                         type: mixin
@@ -23,7 +23,7 @@ fields:
             headline:
                 name: Big Headline
                 description: Shows a big headline with a link
-                icon: octo-icon-text-h1
+                icon: ph ph-text-h-one
                 fields:
                     _mixin:
                         type: mixin
@@ -32,7 +32,7 @@ fields:
             # headline_items:
             #     name: Headline Items
             #     description: Usually follows a headline
-            #     icon: icon-quote-right
+            #     icon: ph ph-quotes
             #     fields:
             #         _mixin:
             #             type: mixin
@@ -41,7 +41,7 @@ fields:
             call_to_action:
                 name: Call To Action
                 description: A block that requests the user do something
-                icon: octo-icon-comment
+                icon: ph ph-chat-circle
                 fields:
                     _mixin:
                         type: mixin
@@ -50,7 +50,7 @@ fields:
             carousel:
                 name: Carousel
                 description: A gallery of images
-                icon: octo-icon-picture
+                icon: ph ph-image
                 fields:
                     _mixin:
                         type: mixin
@@ -59,7 +59,7 @@ fields:
             # feature_table:
             #     name: Feature Table
             #     description: Headers with view detail links
-            #     icon: icon-quote-right
+            #     icon: ph ph-quotes
             #     fields:
             #         _mixin:
             #             type: mixin
@@ -68,7 +68,7 @@ fields:
             # pricing_table:
             #     name: Pricing Table
             #     description: Display a table of available pricing
-            #     icon: icon-quote-right
+            #     icon: ph ph-quotes
             #     fields:
             #         _mixin:
             #             type: mixin
@@ -77,7 +77,7 @@ fields:
             # compare_table:
             #     name: Compare Table
             #     description: Compare items in a table
-            #     icon: icon-quote-right
+            #     icon: ph ph-quotes
             #     fields:
             #         _mixin:
             #             type: mixin
