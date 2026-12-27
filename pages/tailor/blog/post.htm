@@ -32,7 +32,7 @@ vars[activeNavLink] = 'tailor'
                     </h6>
                 {% endif %}
                 {% if post.author %}
-                    <p>by <a href="{{ 'blog/author'|page({ slug: post.author.slug }) }}">{{ post.author.title }}</a></p>
+                    <p>by <a href="{{ 'tailor/blog/author'|page({ slug: post.author.slug }) }}">{{ post.author.title }}</a></p>
                 {% endif %}
                 <p class="text-muted">
                     {{ post.published_at_date|date('j M Y') }}
