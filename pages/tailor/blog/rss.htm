@@ -3,7 +3,7 @@ url = "/blog/rss"
 title = "Blog RSS Feed"
 
 [collection blog]
-handle = "Blog"
+handle = "Test\Blog"
 
 [resources]
 headers[Content-Type] = 'text/xml'
@@ -12,12 +12,12 @@ headers[Content-Type] = 'text/xml'
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>{{ this.page.meta_title ?: this.page.title }}</title>
-        <link>{{ 'blog/index'|page }}</link>
+        <link>{{ 'tailor/blog/index'|page }}</link>
         <description>{{ this.page.meta_description ?: this.page.description }}</description>
-        <atom:link href="{{ 'blog/rss'|page }}" rel="self" type="application/rss+xml" />
+        <atom:link href="{{ 'tailor/blog/rss'|page }}" rel="self" type="application/rss+xml" />
         {% for post in blog %}<item>
             <title>{{ post.title }}</title>
-            <link>{{ 'blog/post'|page({ slug: post.slug }) }}</link>
+            <link>{{ 'tailor/blog/post'|page({ slug: post.slug }) }}</link>
             <guid>{{ post.slug }}</guid>
             <pubDate>{{ post.published_at_date.toRfc2822String }}</pubDate>
             <description>{{ post.featured_text }}</description>

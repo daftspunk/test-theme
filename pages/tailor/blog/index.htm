@@ -23,7 +23,7 @@ vars[activeNavLink] = 'tailor'
             <div class="col-md-10 col-lg-8 px-0">
                 <h1 class="display-4 fst-italic">{{ featuredPost.title }}</h1>
                 <p class="lead my-3">{{ featuredPost.featured_text }}</p>
-                <p class="lead mb-0"><a href="{{ 'blog/post'|page({ slug: featuredPost.slug }) }}" class="text-white fw-bold">Continue reading...</a></p>
+                <p class="lead mb-0"><a href="{{ 'tailor/blog/post'|page({ slug: featuredPost.slug }) }}" class="text-white fw-bold">Continue reading...</a></p>
             </div>
         </div>
     {% endif %}
@@ -69,7 +69,7 @@ vars[activeNavLink] = 'tailor'
                                 {% set dateParsed = date('1-'~date.published_at_month~'-'~date.published_at_year) %}
                                 <li>
                                     <a
-                                        href="{{ 'blog/archive'|page({ month: date.published_at_month, year: date.published_at_year }) }}"
+                                        href="{{ 'tailor/blog/archive'|page({ month: date.published_at_month, year: date.published_at_year }) }}"
                                     >{{ dateParsed|date('F Y') }}</a>
                                     ({{ date.post_count }})
                                 </li>
